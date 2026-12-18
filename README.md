@@ -4,19 +4,9 @@ Five unofficial, animated pixel-art desktop pets from **Breaking Bad** and **Bet
 
 **[Download all five pets](breaking-bad-pixel-pets-codex.zip?raw=true)** · **[Download all 60 English GIFs](breaking-bad-pixel-pets-gifs-en.zip?raw=true)** · [Download the original extended atlases](breaking-bad-pixel-pets-extended.zip?raw=true)
 
-## The pack
-
-| Character | Details | Install | Previews |
-| --- | --- | --- | --- |
-| Saul Goodman | Pink-suited lawyer | [ZIP](saul-goodman.zip?raw=true) | [GIF pack](breaking-bad-pixel-pets-gifs-en.zip?raw=true) |
-| Walter White / Heisenberg | Black hat and dark coat | [ZIP](heisenberg.zip?raw=true) | [GIF pack](breaking-bad-pixel-pets-gifs-en.zip?raw=true) |
-| Jesse Pinkman | An energetic wave and victory jump | [ZIP](jesse-pinkman.zip?raw=true) | [GIF pack](breaking-bad-pixel-pets-gifs-en.zip?raw=true) |
-| Hank Schrader | DEA badge and a purple amethyst | [ZIP](hank-schrader.zip?raw=true) | [GIF pack](breaking-bad-pixel-pets-gifs-en.zip?raw=true) |
-| Skyler White | Blue blouse and a very tired error reaction | [ZIP](skyler-white.zip?raw=true) | [GIF pack](breaking-bad-pixel-pets-gifs-en.zip?raw=true) |
-
 ## Install in Codex
 
-1. Download a ZIP above and extract it. Each pet folder contains `pet.json` and `spritesheet.webp`.
+1. Download the full pack above or a character ZIP below and extract it. Each pet folder contains `pet.json` and `spritesheet.webp`.
 2. Copy the extracted **character folders**, not the ZIP or an extra parent folder, into your Codex home’s `pets` directory. Create `pets` if needed.
 
    | Platform | Default pets directory |
@@ -35,28 +25,33 @@ Each overview shows Idle, Wave, Jump, Run left, Run right, Error, Waiting, Worki
 
 ### Saul Goodman
 
-![Saul Goodman: animation overview](saul-goodman-all-animations-en.gif)
+![Saul Goodman: animation overview](saul-goodman/saul-goodman-all-animations-en.gif)
 
+[Download Saul Goodman (ZIP)](saul-goodman/saul-goodman.zip?raw=true)
 
 ### Walter White / Heisenberg
 
-![Walter White / Heisenberg: animation overview](heisenberg-all-animations-en.gif)
+![Walter White / Heisenberg: animation overview](heisenberg/heisenberg-all-animations-en.gif)
 
+[Download Walter White / Heisenberg (ZIP)](heisenberg/heisenberg.zip?raw=true)
 
 ### Jesse Pinkman
 
-![Jesse Pinkman: animation overview](jesse-pinkman-all-animations-en.gif)
+![Jesse Pinkman: animation overview](jesse-pinkman/jesse-pinkman-all-animations-en.gif)
 
+[Download Jesse Pinkman (ZIP)](jesse-pinkman/jesse-pinkman.zip?raw=true)
 
 ### Hank Schrader
 
-![Hank Schrader: animation overview](hank-schrader-all-animations-en.gif)
+![Hank Schrader: animation overview](hank-schrader/hank-schrader-all-animations-en.gif)
 
+[Download Hank Schrader (ZIP)](hank-schrader/hank-schrader.zip?raw=true)
 
 ### Skyler White
 
-![Skyler White: animation overview](skyler-white-all-animations-en.gif)
+![Skyler White: animation overview](skyler-white/skyler-white-all-animations-en.gif)
 
+[Download Skyler White (ZIP)](skyler-white/skyler-white.zip?raw=true)
 
 ## Credits
 
