@@ -8,17 +8,19 @@ Ten unofficial, animated desktop pets from **Breaking Bad** and **Better Call Sa
 
 | File | What's inside | When to use it |
 | --- | --- | --- |
-| [`breaking-bad-pixel-pets-codex.zip`](breaking-bad-pixel-pets-codex.zip?raw=true) | All five pets in the standard Codex format, with nine animation states each. | Install the original pixel-art collection. |
+| [`breaking-bad-pixel-pets-codex.zip`](breaking-bad-pixel-pets-codex.zip?raw=true) | The five original pixel-art pets in the standard Codex format, with nine animation states each. | Install the original pixel-art collection. |
 | [`breaking-bad-vinyl-pets-codex.zip`](breaking-bad-vinyl-pets-codex.zip?raw=true) | All five vinyl-style pets in the standard Codex format. | Install the new collection. |
 | Individual character ZIPs | One standard Codex pet. Each ZIP is linked below that character's preview and lives in the same repository folder as the GIF. | Install just the character you want. |
 | [`breaking-bad-pixel-pets-extended.zip`](breaking-bad-pixel-pets-extended.zip?raw=true) | Alternate versions of the original five pixel-art pets with v2 sprite sheets: the nine animation states plus 16 look directions. | Only for a client that supports the extended v2 format, or if you want the original art assets. This is an alternative, not an add-on. Use one version per character. |
+| Vinyl-style character `-extended.zip` files | One vinyl-style pet in the extended v2 format, with 16 look directions. | Use instead of the standard ZIP only with clients that support v2. |
+| Vinyl-style character `-sources.zip` files | Original PNG artwork, sprite sheet, and individual animation frames. | Inspect or edit the artwork; not needed to install a pet. |
 | [`breaking-bad-pixel-pets-gifs-en.zip`](breaking-bad-pixel-pets-gifs-en.zip?raw=true) | 60 English-labeled preview GIFs for the original pixel-art pets: 12 per character (one overview, nine state loops, one look-direction preview, and one idle-to-jump transition). | Watch or share the animations. None of these GIFs are installable pets. |
 
 ### What the files do
 
 - `pet.json` tells the app the pet's ID, display name, description, and which sprite sheet to load. The extended version also declares sprite format version 2.
 - `spritesheet.webp` is the transparent image containing the animation frames. The standard sheet is 1536 × 1872 pixels; the extended sheet is 1536 × 2288. Keep it next to `pet.json`.
-- `*-all-animations-en.gif` is the animated overview embedded in this README. It's for previewing the character, not for installation.
+- `*-all-animations*.gif` files are the animated overviews embedded in this README. They are for previewing the characters, not for installation.
 - `README.md` is this guide. The GIF archive also has its own short README describing the previews.
 
 ## Install in Codex
@@ -38,7 +40,7 @@ No installer, scripts, or dependencies. The regular ZIPs use the [documented Cod
 
 ## Animation previews
 
-Each overview shows Idle, Wave, Jump, Run left, Run right, Error, Waiting, Working, and Review. The original pixel-art GIF pack also includes individual loops, look previews, and jump transitions. The vinyl-style previews below use Russian labels.
+Each overview shows Idle, Wave, Jump, Run left, Run right, Error, Waiting, Working, and Review. The original pixel-art GIF pack also includes individual loops, look previews, and jump transitions. All overview GIFs use English labels. Hector's movement states are labeled Roll Left and Roll Right.
 
 ### Saul Goodman
 
