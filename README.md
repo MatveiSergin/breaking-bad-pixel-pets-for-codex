@@ -38,7 +38,7 @@ No installer, scripts, or dependencies. The regular ZIPs use the [documented Cod
 
 ## Animation previews
 
-Each overview shows Idle, Wave, Jump, Run left, Run right, Error, Waiting, Working, and Review. The original pixel-art GIF pack also includes individual loops, look previews, and jump transitions. The vinyl-style previews below use Russian labels.
+Each overview shows Idle, Wave, Jump, Run left, Run right, Error, Waiting, Working, and Review. The original pixel-art GIF pack also includes individual loops, look previews, and jump transitions.
 
 ### Saul Goodman
 
