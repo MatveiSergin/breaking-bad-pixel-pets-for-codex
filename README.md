@@ -102,4 +102,7 @@ Each overview shows Idle, Wave, Jump, Run left, Run right, Error, Waiting, Worki
 
 ## Credits
 
-Original pixel-art collection: concept and art direction by **Dergling**. The five vinyl-style pets are separate AI-assisted fan artwork added in this fork. Neither collection uses screenshots from the series. Character names and likenesses belong to their respective rights holders. This project is not affiliated with OpenAI or the creators of either series.
+- **Dergling**: Concept and art direction for the five original pixel-art pets.
+- **MatveiSergin**: Concept and art direction for the five vinyl-style pets.
+
+Neither collection uses screenshots from the series. Character names and likenesses belong to their respective rights holders. This project is not affiliated with OpenAI or the creators of either series.
